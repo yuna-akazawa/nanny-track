@@ -24,3 +24,48 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Print-friendly styles */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+
+  nav {
+    display: none !important;
+  }
+
+  button:not(.print-keep) {
+    display: none !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-break {
+    page-break-before: always;
+  }
+
+  .shadow-lg,
+  .shadow-sm,
+  .shadow {
+    box-shadow: none !important;
+  }
+
+  .bg-gradient-to-r {
+    background: white !important;
+    color: black !important;
+  }
+
+  .border {
+    border-color: #e5e7eb !important;
+  }
+
+  .text-blue-500,
+  .text-purple-600,
+  .text-green-600 {
+    color: black !important;
+  }
+}

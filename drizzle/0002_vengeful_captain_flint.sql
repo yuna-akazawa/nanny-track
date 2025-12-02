@@ -1,0 +1,1 @@
+ALTER TABLE `time_off` ADD `created_at` text NOT NULL;
